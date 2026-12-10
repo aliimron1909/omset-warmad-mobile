@@ -1,3 +1,32 @@
+## v5.4.2 - 2026-12-10
+
+APK arm64: [`Omset-WarMad-v5.4.2-arm64-release.apk`](releases/v5.4.2.md)
+
+## Omset-WarMad v5.4.2
+
+Perubahan sejak v5.4.1. Rilis ini memperbaiki cara aplikasi dirilis, bukan fitur di dalam aplikasi.
+
+### Rilis otomatis yang tahan lama
+- Rilis kini memakai **GitHub App**, bukan token pribadi yang bisa kedaluwarsa. Token dibuat otomatis setiap kali build berjalan.
+- Setiap rilis punya **commit, tag, dan tanggal sendiri** di repo publik, sehingga arsip "Source code" tidak lagi menunjuk versi lama.
+- Catatan rilis ditulis dalam Bahasa Indonesia dari riwayat perubahan, dengan berkas rilis tersimpan di `releases/`.
+- Rilis yang sudah lengkap tidak dibangun ulang; rilis yang kehilangan APK dilengkapi otomatis.
+- Jadwal mingguan memeriksa dan memulihkan rilis yang gagal.
+
+### Aplikasi
+- Tidak ada perubahan perilaku. Isi aplikasi sama dengan v5.4.1 (Cek Stok lengkap, penginput, uang tunai pada selisih, sinkron tahan hapus).
+
+---
+Catatan: file APK arm64 tersedia di aset rilis ini. Aplikasi tetap dapat dipakai tanpa sinkron; sinkron dan Cek Stok memerlukan kode akses.
+
+---
+
+**APK arm64** `Omset-WarMad-v5.4.2-arm64-release.apk`
+
+Sertifikat penandatangan SHA-256: `9C:94:A7:4A:2E:73:A1:B0:C9:F2:33:02:75:83:76:B0:4B:99:0B:DC:6B:74:DF:91:84:E2:FC:AE:86:7C:2D:47`
+
+Aplikasi tetap bisa dipakai tanpa sinkron; sinkron dan Cek Stok memerlukan kode akses.
+
 # Catatan Perubahan
 
 ## v5.4.1
