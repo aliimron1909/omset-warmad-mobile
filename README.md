@@ -1,6 +1,6 @@
 # Omset-WarMad (Android)
 
-Aplikasi kasir dan rekap omset untuk warung: catat pemasukan harian, hitung bagi hasil, cek stok, dan kirim rekap lewat WhatsApp atau PDF.
+Aplikasi rekap omset untuk warung Madura: catat pemasukan harian, hitung bagi hasil, cek stok, dan kirim rekap lewat WhatsApp atau PDF.
 
 **Unduh aplikasi:** buka halaman [Releases](https://github.com/aliimron1909/omset-warmad-mobile/releases) dan pilih APK `arm64` versi terbaru.
 
