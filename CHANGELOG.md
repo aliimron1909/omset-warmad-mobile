@@ -1,3 +1,26 @@
+## v5.4.8 - 2026-12-17
+
+APK arm64: [`Omset-WarMad-v5.4.8-arm64-release.apk`](releases/v5.4.8.md)
+
+## Omset-WarMad v5.4.8
+
+### Fitur
+- **Tema Tampilan** di Pengaturan (mengikuti web): pilihan Liquid Glass (ikut sistem/terang/gelap) dan Klasik (ikut sistem/terang/gelap). Default mengikuti web: akun Premium/karyawan → Liquid Glass, gratis → Klasik ikut sistem. Opsi Liquid Glass khusus Premium/karyawan.
+
+### Perbaikan
+- Perbaikan merge data siklus (`cycleStok`/`cycleNames`) saat sinkron/gabung backup: digabung per-field agar nilai seperti `kas`/catatan stok tidak hilang ketika hanya ada di salah satu sisi.
+
+### Catatan
+- Buka Pengaturan → Tema Tampilan untuk memilih tema. Perubahan ini hanya pada aplikasi mobile.
+
+---
+
+**APK arm64** `Omset-WarMad-v5.4.8-arm64-release.apk`
+
+Sertifikat penandatangan SHA-256: `9C:94:A7:4A:2E:73:A1:B0:C9:F2:33:02:75:83:76:B0:4B:99:0B:DC:6B:74:DF:91:84:E2:FC:AE:86:7C:2D:47`
+
+Aplikasi tetap bisa dipakai tanpa sinkron; sinkron dan Cek Stok memerlukan kode akses.
+
 ## v5.4.7 - 2026-12-16
 
 APK arm64: [`Omset-WarMad-v5.4.7-arm64-release.apk`](releases/v5.4.7.md)
