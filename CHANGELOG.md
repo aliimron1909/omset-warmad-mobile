@@ -1,3 +1,23 @@
+## v5.5.1 - 2026-12-18
+
+APK arm64: [`Omset-WarMad-v5.5.1-arm64-release.apk`](releases/v5.5.1.md)
+
+## Omset-WarMad v5.5.1
+
+Perubahan sejak v5.5.0:
+
+- fix: perbaiki path copy README di workflow rilis
+- feat: tambah warung premium dan perbarui README publik
+- docs: tandai rilis 5.5.0 terbit
+
+---
+
+**APK arm64** `Omset-WarMad-v5.5.1-arm64-release.apk`
+
+Sertifikat penandatangan SHA-256: `9C:94:A7:4A:2E:73:A1:B0:C9:F2:33:02:75:83:76:B0:4B:99:0B:DC:6B:74:DF:91:84:E2:FC:AE:86:7C:2D:47`
+
+Aplikasi tetap bisa dipakai tanpa sinkron; sinkron dan Cek Stok memerlukan kode akses.
+
 ## v5.5.0 - 2026-12-18
 
 APK arm64: [`Omset-WarMad-v5.5.0-arm64-release.apk`](releases/v5.5.0.md)
