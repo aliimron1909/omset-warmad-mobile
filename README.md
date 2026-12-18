@@ -1,6 +1,6 @@
 # Omset-WarMad (Aplikasi Android)
 
-Aplikasi catatan omset harian warung/kios — versi native Flutter (Android).
+Aplikasi catatan omset harian warung Madura — versi native Flutter (Android).
 
 - **Website / Web App:** https://omsetwarmad.click
 - **Download APK (rilis terbaru):** https://github.com/rffamily/omset-warmad-mobile/releases/latest
