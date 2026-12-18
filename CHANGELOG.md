@@ -1,3 +1,37 @@
+## v5.9.0 - 2026-12-18
+
+- APK universal (disarankan): [`Omset-WarMad-v5.9.0-universal-release.apk`](releases/v5.9.0.md)
+- APK arm64: [`Omset-WarMad-v5.9.0-arm64-release.apk`](releases/v5.9.0.md)
+
+## Omset-WarMad v5.9.0
+
+### Baru
+- **Widget home screen Android (2 ukuran).** Tambahkan widget "Omset-WarMad" dari launcher: **4x2 lengkap** (nama warung, omset hari ini, siklus/hari ke-, kontrak) atau **4x1 ringkas** (nama warung + omset hari ini). Ketuk widget untuk membuka aplikasi. Tersedia untuk semua pengguna.
+
+### Perbaikan
+- **Face unlock sekarang terdeteksi.** Pemeriksaan biometrik memakai `BIOMETRIC_WEAK` (superset STRONG), sehingga wajah Class 2 yang didukung perangkat bisa dipakai untuk buka kunci, selain sidik jari. Teks Pengaturan/layar kunci diperjelas menjadi "sidik jari atau wajah".
+- Percobaan biometrik yang belum cocok tidak lagi langsung menutup prompt; pengguna bisa mencoba lagi sebelum beralih ke PIN.
+
+### Privasi & keamanan
+- Saat **kunci layar aktif**, widget hanya menampilkan "Buka aplikasi untuk melihat omset" (angka tidak ditampilkan di launcher).
+- Snapshot widget hanya berisi ringkasan omset lokal; tidak memuat PIN/hash PIN, tidak ikut backup/restore, dan tidak disinkronkan.
+
+### Catatan
+- Tidak ada perubahan data, endpoint, atau backend. Versi/changelog web tidak diubah (`omsetwarmad.click` tetap 4.0.24).
+- Tetap dua APK: universal (disarankan) dan arm64. Sertifikat penandatangan sama, update bisa dipasang tanpa uninstall.
+
+---
+
+**APK (pilih salah satu):**
+- Universal (disarankan, semua perangkat Android): `Omset-WarMad-v5.9.0-universal-release.apk`
+  - SHA-256: `6e9e33b1a8a2a0da5299bffb4bdb8a55509935a18e3080aebccee0d25406b3bd`
+- ARM64 saja (ukuran lebih kecil, HP arm64 modern): `Omset-WarMad-v5.9.0-arm64-release.apk`
+  - SHA-256: `e8fc0136f61119c276af2b0613c425933f30c387dc70ca59f6dc4411aa01ecde`
+
+Sertifikat penandatangan SHA-256: `9C:94:A7:4A:2E:73:A1:B0:C9:F2:33:02:75:83:76:B0:4B:99:0B:DC:6B:74:DF:91:84:E2:FC:AE:86:7C:2D:47`
+
+Aplikasi tetap bisa dipakai tanpa sinkron; sinkron dan Cek Stok memerlukan kode akses.
+
 ## v5.8.1 - 2026-12-18
 
 - APK universal (disarankan): [`Omset-WarMad-v5.8.1-universal-release.apk`](releases/v5.8.1.md)

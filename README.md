@@ -32,9 +32,11 @@
 - Tema **Liquid Glass**.
 - Foto/logo warung.
 - **Masuk dengan email / Google** di HP baru tanpa mengetik kode lisensi (email harus sudah ditautkan).
-- **Tautkan / ganti email** di Pengaturan › Akun Pemilik (Email): verifikasi OTP 6 digit atau Google, cek status, dan petunjuk "Lupa Email?" dari kode lisensi.
+- **Tautkan / ganti email** di Pengaturan › **Akun & Lisensi**: verifikasi OTP 6 digit atau Google, cek status, dan petunjuk "Lupa Email?" dari kode lisensi.
 
 Pembelian/aktivasi Premium dan bantuan: lewat menu Premium di aplikasi (WhatsApp admin).
+
+- **Widget home screen** (Android): tambah widget Omset-WarMad 4x2 atau 4x1 untuk melihat omset hari ini; saat kunci layar aktif, angka disembunyikan.
 
 ## Tutorial singkat
 
@@ -45,8 +47,8 @@ Pembelian/aktivasi Premium dan bantuan: lewat menu Premium di aplikasi (WhatsApp
 
 ### 2. Mulai (pemilik, gratis/lokal)
 1. Pada layar awal pilih **Pemilik Warung** lalu tekan **Mulai Gratis (Simpan di HP)**.
-2. Buka tab **Pengaturan** → isi **Profil Warung** (nama warung, pemilik, karyawan, persentase, kontrak) → **Simpan Profil**.
-3. (Opsional) Atur **Sistem Siklus** (30 hari otomatis / bulan kalender / tanggal serah terima).
+2. Buka tab **Pengaturan** → buka grup **Warung & Profil**, isi nama warung, pemilik, karyawan, persentase, dan kontrak → **Simpan Profil**.
+3. (Opsional) Buka grup **Siklus & Penjaga** untuk mengatur siklus (30 hari otomatis / bulan kalender / tanggal serah terima).
 
 ### 3. Input omset harian
 1. Buka tab **Input**.
@@ -59,12 +61,12 @@ Pembelian/aktivasi Premium dan bantuan: lewat menu Premium di aplikasi (WhatsApp
 3. Catatan: versi gratis PDF maks. 1× per bulan dan ada watermark.
 
 ### 5. Backup & restore
-1. Buka **Pengaturan** → **Backup & Restore**.
+1. Buka **Pengaturan** → **Data & Backup**.
 2. **Backup JSON** untuk cadangan penuh; **Backup Omset XLSX** untuk data omset.
 3. **Restore JSON/XLSX** untuk memulihkan (pilih mode Gabungkan/Timpa sesuai kebutuhan). Gunakan **Contoh Format XLSX** sebagai acuan.
 
 ### 6. Aktifkan Premium & sync
-1. Buka **Pengaturan** → bagian **Premium** → ikuti petunjuk beli (QRIS via WA admin) atau masukkan kode lisensi.
+1. Buka **Pengaturan** → grup **Akun & Lisensi** → ikuti petunjuk beli (QRIS via WA admin) atau masukkan kode lisensi.
 2. Setelah Premium aktif, hubungkan/simpan **kode akses** lalu sinkronkan agar data tersimpan di cloud.
 
 ### 7. Masuk dengan email / Google (HP baru, Premium)
@@ -73,10 +75,10 @@ Pembelian/aktivasi Premium dan bantuan: lewat menu Premium di aplikasi (WhatsApp
 3. **Lupa email?** di jendela masuk menampilkan petunjuk (huruf pertama dan domain) setelah kode lisensi dimasukkan; ketik email lengkapnya di kolom Email.
 4. Setelah masuk, pilih kebijakan data lokal seperti Aktivasi biasanya. Tidak ada data yang dihapus tanpa konfirmasi.
 
-Di perangkat yang sudah aktif, buka **Pengaturan** → **Akun Pemilik (Email)** untuk **Cek Status**, **Tautkan/Ganti Email**, **Tautkan dengan Google**, atau **Lupa Email?**. Tombol **Keluar** di **Sesi & Warung** juga melepas perangkat dari jatah lisensi di server.
+Di perangkat yang sudah aktif, buka **Pengaturan** → **Akun & Lisensi** untuk **Cek Status**, **Tautkan/Ganti Email**, **Tautkan dengan Google**, atau **Lupa Email?**. Tombol **Keluar** di grup yang sama juga melepas perangkat dari jatah lisensi di server.
 
 ### 8. Tambah warung (Premium)
-1. Buka **Pengaturan** → **Sesi & Warung**.
+1. Buka **Pengaturan** → grup **Warung & Profil**.
 2. Pilih **Warung aktif** atau tekan **Tambah Warung** (Premium, maks. 5 warung).
 3. Masukkan nama warung baru; warung langsung aktif dan ikut tersinkron.
 
@@ -91,7 +93,7 @@ Di perangkat yang sudah aktif, buka **Pengaturan** → **Akun Pemilik (Email)** 
 1. Gunakan menu/fitur **Cek Stok** untuk hitung stok saat serah terima, simpan nilai stok per siklus, dan lihat selisihnya di Rekap.
 
 ### 11. Pengingat omset
-1. Buka **Pengaturan** → aktifkan **Pengingat omset harian (09:00)** (khusus Premium).
+1. Buka **Pengaturan** → grup **Pengingat 09:00** → aktifkan pengingat harian (khusus Premium).
 2. Gunakan **Tes Pengingat** untuk memastikan notifikasi muncul. Izin notifikasi Android harus diizinkan.
 
 ## Info teknis
