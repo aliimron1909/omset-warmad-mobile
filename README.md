@@ -1,33 +1,98 @@
-# Omset-WarMad (Android)
+# Omset-WarMad (Aplikasi Android)
 
-Aplikasi rekap omset untuk warung Madura: catat pemasukan harian, hitung bagi hasil, cek stok, dan kirim rekap lewat WhatsApp atau PDF.
+Aplikasi catatan omset harian warung/kios — versi native Flutter (Android).
 
-**Unduh aplikasi:** buka halaman [Releases](https://github.com/aliimron1909/omset-warmad-mobile/releases) dan pilih APK `arm64` versi terbaru.
+- **Website / Web App:** https://omsetwarmad.click
+- **Download APK (rilis terbaru):** https://github.com/rffamily/omset-warmad-mobile/releases/latest
+- **Repo rilis publik (APK):** https://github.com/rffamily/omset-warmad-mobile
 
-Repo ini hanya berisi rilis APK dan catatan perubahan. Kode sumber tidak dipublikasikan.
+> Repositori web asli dipakai sebagai panel admin/cadangan. Backend/API yang sama dengan web (`/api/sync`, `/api/lisensi`, `/api/stok`, `/api/akun`).
 
 ## Fitur
-- **Rekap harian** dengan siklus 30 hari otomatis dan tutup siklus manual.
-- **Bagi hasil** pemilik dan karyawan, termasuk selisih stok dan uang tunai.
-- **Cek Stok Premium**: katalog barang, hitung stok, riwayat per siklus, PDF, serta backup dan restore XLSX.
-- **Penginput** tercatat di riwayat, PDF, dan XLSX.
-- **Sinkron** opsional antar perangkat dengan kode akses; catatan yang dihapus tidak muncul kembali.
-- **Ekspor** PDF F4, WhatsApp, dan backup JSON/XLSX.
-- Tanggal tampil dalam format `dd-mm-yyyy`.
 
-## Kebutuhan
-- Android 7.0 atau lebih baru, arsitektur **arm64**.
-- Package `com.rffamily.warmad`, penandatangan SHA-256:
-  `9C:94:A7:4A:2E:73:A1:B0:C9:F2:33:02:75:83:76:B0:4B:99:0B:DC:6B:74:DF:91:84:E2:FC:AE:86:7C:2D:47`
+### Gratis
+- 1 warung.
+- Catat omset harian (siklus/hari, pengeluaran, catatan), riwayat per siklus.
+- Rekap siklus: total omset, pengeluaran, bagi hasil (persentase pemilik/karyawan), selisih stok & uang tunai.
+- Backup & restore data lokal (JSON cadangan penuh, XLSX omset) + contoh format XLSX.
+- Ekspor/download PDF rekap (maks. 1× per bulan, dengan watermark).
+- Data tersimpan lokal di HP (bisa dipakai tanpa sinkron).
+- Tema klasik (terang/gelap/ikut sistem).
 
-## Privasi
-- Data warung disimpan di perangkat. Sinkron hanya aktif bila Anda memasukkan kode akses.
-- Tidak ada iklan dan tidak ada pelacakan pihak ketiga.
-- Backup dan ekspor sepenuhnya atas kendali Anda.
+### Premium (Rp 100.000 sekali bayar, tanpa langganan)
+- Kelola sampai **5 warung** dalam satu aplikasi (pindah warung sekali tap/tambah warung).
+- **Sync cloud** multi-perangkat (kode akses pemilik).
+- **Akses karyawan**: buat kode karyawan (maks. 1 perangkat/kode), kirim tautan, cabut/aktifkan, lepas HP, hapus.
+- **Cek Stok & Edit Stok** di aplikasi (hitung stok saat serah terima, tambah/ubah/hapus barang & harga, selisih stok masuk rekap).
+- **PDF** tanpa batas, tanpa watermark, dengan logo warung.
+- Grafik omset per-siklus.
+- Pengingat omset harian (notifikasi) + tes pengingat.
+- Tema **Liquid Glass**.
+- Foto/logo warung.
+- Masuk dengan email pemilik (untuk pemulihan akun).
 
-## Bantuan
-- WhatsApp admin Premium: [6285939309321](https://wa.me/6285939309321)
-- Masalah atau permintaan fitur: buka [Issues](https://github.com/aliimron1909/omset-warmad-mobile/issues)
+Pembelian/aktivasi Premium dan bantuan: lewat menu Premium di aplikasi (WhatsApp admin).
 
-## Lisensi
-Aplikasi ini gratis dipakai untuk warung Anda. Kode sumber, logo, dan aset desain tidak boleh disalin atau didistribusikan ulang tanpa izin.
+## Tutorial singkat
+
+### 1. Instalasi
+1. Unduh APK arm64 dari halaman [Rilis Terbaru](https://github.com/rffamily/omset-warmad-mobile/releases/latest).
+2. Pasang di Android (izinkan pemasangan dari sumber ini jika diminta).
+3. Buka aplikasi **Omset-WarMad**.
+
+### 2. Mulai (pemilik, gratis/lokal)
+1. Pada layar awal pilih **Pemilik Warung** lalu tekan **Mulai Gratis (Simpan di HP)**.
+2. Buka tab **Pengaturan** → isi **Profil Warung** (nama warung, pemilik, karyawan, persentase, kontrak) → **Simpan Profil**.
+3. (Opsional) Atur **Sistem Siklus** (30 hari otomatis / bulan kalender / tanggal serah terima).
+
+### 3. Input omset harian
+1. Buka tab **Input**.
+2. Pilih tanggal, isi **Omset** (dan pengeluaran/catatan bila ada), lalu simpan.
+3. Riwayat per siklus tampil di bawah form; entri bisa diedit/dihapus (sesuai peran).
+
+### 4. Rekap & PDF
+1. Buka tab **Rekap** untuk melihat ringkasan siklus (omset, pengeluaran, bagi hasil, stok/kas).
+2. Gunakan **Download PDF F4** / **Kirim Slip via WhatsApp** sesuai kebutuhan.
+3. Catatan: versi gratis PDF maks. 1× per bulan dan ada watermark.
+
+### 5. Backup & restore
+1. Buka **Pengaturan** → **Backup & Restore**.
+2. **Backup JSON** untuk cadangan penuh; **Backup Omset XLSX** untuk data omset.
+3. **Restore JSON/XLSX** untuk memulihkan (pilih mode Gabungkan/Timpa sesuai kebutuhan). Gunakan **Contoh Format XLSX** sebagai acuan.
+
+### 6. Aktifkan Premium & sync
+1. Buka **Pengaturan** → bagian **Premium** → ikuti petunjuk beli (QRIS via WA admin) atau masukkan kode lisensi.
+2. Setelah Premium aktif, hubungkan/simpan **kode akses** lalu sinkronkan agar data tersimpan di cloud.
+
+### 7. Tambah warung (Premium)
+1. Buka **Pengaturan** → **Sesi & Warung**.
+2. Pilih **Warung aktif** atau tekan **Tambah Warung** (Premium, maks. 5 warung).
+3. Masukkan nama warung baru; warung langsung aktif dan ikut tersinkron.
+
+### 8. Akses karyawan (Premium)
+1. Pastikan Premium aktif, kode akses terhubung, dan perangkat online.
+2. Buka **Pengaturan** → **Akses Karyawan**.
+3. Pilih warung, isi nama karyawan, tekan **Buat Kode Karyawan**.
+4. **Kirim Tautan** (WA) ke karyawan, atau bagikan kodenya. Karyawan masuk lewat opsi **Karyawan** di layar awal dengan kode tersebut.
+5. Kelola: **Cabut/Aktifkan**, **Lepas HP** (pindah perangkat), **Hapus** (setelah dicabut).
+
+### 9. Cek stok (Premium)
+1. Gunakan menu/fitur **Cek Stok** untuk hitung stok saat serah terima, simpan nilai stok per siklus, dan lihat selisihnya di Rekap.
+
+### 10. Pengingat omset
+1. Buka **Pengaturan** → aktifkan **Pengingat omset harian (09:00)** (khusus Premium).
+2. Gunakan **Tes Pengingat** untuk memastikan notifikasi muncul. Izin notifikasi Android harus diizinkan.
+
+## Info teknis
+- Package: `com.rffamily.warmad` (Android 7.0+ arm64).
+- Backend sama dengan web: `https://omsetwarmad.click` (API).
+- Rilis dibangun & ditandatangani otomatis via GitHub Actions (lihat [`docs/RELEASE.md`](docs/RELEASE.md)).
+
+## Pengembangan
+```bash
+flutter pub get
+flutter test
+flutter run
+```
+
+Build rilis manual: lihat [`docs/BUILD_RELEASE.md`](docs/BUILD_RELEASE.md). Kunci/password **jangan** di-commit.
