@@ -1,9 +1,10 @@
 # Omset-WarMad (Aplikasi Android)
 
-Aplikasi catatan omset harian warung Madura — versi native Flutter (Android).
+Aplikasi catatan omset harian warung/kios — versi native Flutter (Android).
 
 - **Website / Web App:** https://omsetwarmad.click
 - **Download APK (rilis terbaru):** https://github.com/rffamily/omset-warmad-mobile/releases/latest
+  - Pilih **universal** (disarankan, semua perangkat Android) atau **arm64** (ukuran lebih kecil, HP arm64 modern).
 - **Repo rilis publik (APK):** https://github.com/rffamily/omset-warmad-mobile
 
 > Repositori web asli dipakai sebagai panel admin/cadangan. Backend/API yang sama dengan web (`/api/sync`, `/api/lisensi`, `/api/stok`, `/api/akun`).
@@ -36,7 +37,7 @@ Pembelian/aktivasi Premium dan bantuan: lewat menu Premium di aplikasi (WhatsApp
 ## Tutorial singkat
 
 ### 1. Instalasi
-1. Unduh APK arm64 dari halaman [Rilis Terbaru](https://github.com/rffamily/omset-warmad-mobile/releases/latest).
+1. Unduh APK dari halaman [Rilis Terbaru](https://github.com/rffamily/omset-warmad-mobile/releases/latest) — pilih **universal** (disarankan) atau **arm64** (HP arm64 modern).
 2. Pasang di Android (izinkan pemasangan dari sumber ini jika diminta).
 3. Buka aplikasi **Omset-WarMad**.
 
@@ -84,7 +85,7 @@ Pembelian/aktivasi Premium dan bantuan: lewat menu Premium di aplikasi (WhatsApp
 2. Gunakan **Tes Pengingat** untuk memastikan notifikasi muncul. Izin notifikasi Android harus diizinkan.
 
 ## Info teknis
-- Package: `com.rffamily.warmad` (Android 7.0+ arm64).
+- Package: `com.rffamily.warmad` (Android 7.0+). APK universal (disarankan) dan arm64.
 - Backend sama dengan web: `https://omsetwarmad.click` (API).
 - Rilis dibangun & ditandatangani otomatis via GitHub Actions (lihat [`docs/RELEASE.md`](docs/RELEASE.md)).
 

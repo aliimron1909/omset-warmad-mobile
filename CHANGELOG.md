@@ -1,3 +1,34 @@
+## v5.6.0 - 2026-12-18
+
+- APK universal (disarankan): [`Omset-WarMad-v5.6.0-universal-release.apk`](releases/v5.6.0.md)
+- APK arm64: [`Omset-WarMad-v5.6.0-arm64-release.apk`](releases/v5.6.0.md)
+
+## Omset-WarMad v5.6.0
+
+### Fitur
+- **APK universal** now tersedia di samping arm64. Universal bisa dipasang di semua perangkat Android (arm64, arm32, x86_64); arm64 tetap disediakan untuk ukuran lebih kecil. Pilih salah satu di halaman rilis.
+- **Data Uji Coba** di Pengaturan › Backup & Restore: tombol untuk menambah 20 catatan omset contoh (2 siklus) ke warung aktif. Hanya tersedia untuk pemilik (bukan karyawan), dengan konfirmasi lebih dulu, dan bisa dihapus lagi lewat hapus catatan biasa.
+- **Riwayat Versi** di Pengaturan › Aplikasi (dan dari dialog Cek Update): daftar rilis terbaru beserta catatan rilis dan tanggalnya, langsung dari GitHub. Versi yang sedang terpasang ditandai "terpasang".
+
+### Perbaikan
+- Pemeriksa pembaruan kini memakai repo publik `rffamily/omset-warmad-mobile` dan memprioritaskan aset APK universal saat mengunduh update (fallback ke arm64 untuk rilis lama).
+
+### Catatan
+- Rilis ini tidak mengubah versi/changelog web (`omsetwarmad.click` tetap aktif, web tetap 4.0.24).
+- Sertifikat penandatangan tetap sama; APK lama dan baru memakai kunci yang identik sehingga update bisa dipasang tanpa uninstall.
+
+---
+
+**APK (pilih salah satu):**
+- Universal (disarankan, semua perangkat Android): `Omset-WarMad-v5.6.0-universal-release.apk`
+  - SHA-256: `82bd529e9e66dc0463248d015e7af6f2b49ab3254421e9b954c4b65053449efb`
+- ARM64 saja (ukuran lebih kecil, HP arm64 modern): `Omset-WarMad-v5.6.0-arm64-release.apk`
+  - SHA-256: `289809f0241e0a397523e8978b6450ade166b3009934651d5289ca4af814c56d`
+
+Sertifikat penandatangan SHA-256: `9C:94:A7:4A:2E:73:A1:B0:C9:F2:33:02:75:83:76:B0:4B:99:0B:DC:6B:74:DF:91:84:E2:FC:AE:86:7C:2D:47`
+
+Aplikasi tetap bisa dipakai tanpa sinkron; sinkron dan Cek Stok memerlukan kode akses.
+
 ## v5.5.1 - 2026-12-18
 
 APK arm64: [`Omset-WarMad-v5.5.1-arm64-release.apk`](releases/v5.5.1.md)
