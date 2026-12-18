@@ -31,7 +31,8 @@
 - Pengingat omset harian (notifikasi) + tes pengingat.
 - Tema **Liquid Glass**.
 - Foto/logo warung.
-- Masuk dengan email pemilik (untuk pemulihan akun).
+- **Masuk dengan email / Google** di HP baru tanpa mengetik kode lisensi (email harus sudah ditautkan).
+- **Tautkan / ganti email** di Pengaturan › Akun Pemilik (Email): verifikasi OTP 6 digit atau Google, cek status, dan petunjuk "Lupa Email?" dari kode lisensi.
 
 Pembelian/aktivasi Premium dan bantuan: lewat menu Premium di aplikasi (WhatsApp admin).
 
@@ -66,22 +67,30 @@ Pembelian/aktivasi Premium dan bantuan: lewat menu Premium di aplikasi (WhatsApp
 1. Buka **Pengaturan** → bagian **Premium** → ikuti petunjuk beli (QRIS via WA admin) atau masukkan kode lisensi.
 2. Setelah Premium aktif, hubungkan/simpan **kode akses** lalu sinkronkan agar data tersimpan di cloud.
 
-### 7. Tambah warung (Premium)
+### 7. Masuk dengan email / Google (HP baru, Premium)
+1. Buka aplikasi, pilih **Premium (email, Google, atau kode)** di layar awal.
+2. Tekan **Masuk dengan Email**, masukkan email pemilik yang sudah ditautkan, lalu ketik kode 6 digit yang dikirim (berlaku 10 menit). Atau tekan **Masuk dengan Google**.
+3. **Lupa email?** di jendela masuk menampilkan petunjuk (huruf pertama dan domain) setelah kode lisensi dimasukkan; ketik email lengkapnya di kolom Email.
+4. Setelah masuk, pilih kebijakan data lokal seperti Aktivasi biasanya. Tidak ada data yang dihapus tanpa konfirmasi.
+
+Di perangkat yang sudah aktif, buka **Pengaturan** → **Akun Pemilik (Email)** untuk **Cek Status**, **Tautkan/Ganti Email**, **Tautkan dengan Google**, atau **Lupa Email?**. Tombol **Keluar** di **Sesi & Warung** juga melepas perangkat dari jatah lisensi di server.
+
+### 8. Tambah warung (Premium)
 1. Buka **Pengaturan** → **Sesi & Warung**.
 2. Pilih **Warung aktif** atau tekan **Tambah Warung** (Premium, maks. 5 warung).
 3. Masukkan nama warung baru; warung langsung aktif dan ikut tersinkron.
 
-### 8. Akses karyawan (Premium)
+### 9. Akses karyawan (Premium)
 1. Pastikan Premium aktif, kode akses terhubung, dan perangkat online.
 2. Buka **Pengaturan** → **Akses Karyawan**.
 3. Pilih warung, isi nama karyawan, tekan **Buat Kode Karyawan**.
 4. **Kirim Tautan** (WA) ke karyawan, atau bagikan kodenya. Karyawan masuk lewat opsi **Karyawan** di layar awal dengan kode tersebut.
 5. Kelola: **Cabut/Aktifkan**, **Lepas HP** (pindah perangkat), **Hapus** (setelah dicabut).
 
-### 9. Cek stok (Premium)
+### 10. Cek stok (Premium)
 1. Gunakan menu/fitur **Cek Stok** untuk hitung stok saat serah terima, simpan nilai stok per siklus, dan lihat selisihnya di Rekap.
 
-### 10. Pengingat omset
+### 11. Pengingat omset
 1. Buka **Pengaturan** → aktifkan **Pengingat omset harian (09:00)** (khusus Premium).
 2. Gunakan **Tes Pengingat** untuk memastikan notifikasi muncul. Izin notifikasi Android harus diizinkan.
 
