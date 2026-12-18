@@ -1,3 +1,36 @@
+## v5.7.0 - 2026-12-18
+
+- APK universal (disarankan): [`Omset-WarMad-v5.7.0-universal-release.apk`](releases/v5.7.0.md)
+- APK arm64: [`Omset-WarMad-v5.7.0-arm64-release.apk`](releases/v5.7.0.md)
+
+## Omset-WarMad v5.7.0
+
+### Fitur
+- **Kunci layar** di Pengaturan › Keamanan: aktifkan PIN 4 digit untuk membuka aplikasi. Aplikasi terkunci saat dibuka dan ketika kembali dari latar belakang.
+- **Sidik jari / face unlock**: bila perangkat mendukung, tombol "Buka dengan Sidik Jari / Face Unlock" muncul di layar kunci. PIN tetap bisa dipakai kapan saja.
+- **Kode pemulihan 6 digit** dibuat saat PIN dibuat/diganti dan ditampilkan sekali. Bila PIN lupa, kode ini membuka aplikasi sekaligus membuat PIN baru.
+- PIN dan kode pemulihan disimpan terpisah dari data omset sebagai hash SHA-256 bergaram di perangkat; tidak ikut Backup JSON/XLSX maupun sinkronisasi cloud.
+
+### Perbaikan
+- README publik diperbarui: tagline "warung/kios Madura" dan petunjuk memilih APK.
+
+### Catatan
+- Tetap dua APK: universal (disarankan, semua perangkat) dan arm64 (ukuran lebih kecil). Tidak menambah arm32/x86_64 agar daftar unduhan tidak panjang.
+- Versi dan changelog web tidak diubah (`omsetwarmad.click` tetap aktif, web tetap 4.0.24).
+- Sertifikat penandatangan sama seperti rilis sebelumnya; update bisa dipasang tanpa uninstall.
+
+---
+
+**APK (pilih salah satu):**
+- Universal (disarankan, semua perangkat Android): `Omset-WarMad-v5.7.0-universal-release.apk`
+  - SHA-256: `b3869af0d61ce2b9fe3b09be82338b0961054f3f2a8dc916d685547cbbd63fc4`
+- ARM64 saja (ukuran lebih kecil, HP arm64 modern): `Omset-WarMad-v5.7.0-arm64-release.apk`
+  - SHA-256: `96b020850a8dc852f83a5d6edd06a129efb9e86ad85684a39e6f69816f0feb5a`
+
+Sertifikat penandatangan SHA-256: `9C:94:A7:4A:2E:73:A1:B0:C9:F2:33:02:75:83:76:B0:4B:99:0B:DC:6B:74:DF:91:84:E2:FC:AE:86:7C:2D:47`
+
+Aplikasi tetap bisa dipakai tanpa sinkron; sinkron dan Cek Stok memerlukan kode akses.
+
 ## v5.6.0 - 2026-12-18
 
 - APK universal (disarankan): [`Omset-WarMad-v5.6.0-universal-release.apk`](releases/v5.6.0.md)
